@@ -5,10 +5,6 @@ import java.util.UUID
 
 private const val TMP_PREFIX = "tmp/"
 
-/**
- * Moves a `tmp/` upload to `{scope}/{resourceId}/{purpose}/{fileName}`.
- * Keys that are already dedicated are returned unchanged.
- */
 fun FileStorageService.moveTmpToDedicatedPath(
     objectKey: String,
     scope: UploadScope,
